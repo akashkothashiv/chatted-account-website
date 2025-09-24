@@ -1,0 +1,49 @@
+.cards{
+    background-color: rgb(160, 236, 241);
+    height: auto;
+}
+
+.cardso{
+    background-color: rgb(178, 220, 248);
+    height: auto;
+}
+    footer {
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+      padding: 40px 0 10px;
+    }
+    footer .footer-logo img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+    footer a {
+      text-decoration: none;
+      color: #000;
+    }
+    footer a:hover {
+      color: #0d6efd;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin-right: 10px;
+      font-size: 18px;
+      color: #000;
+      border: 1px solid #aaa;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      text-align: center;
+      line-height: 35px;
+    }
+    .social-icons a:hover {
+      background: #0d6efd;
+      color: #fff;
+      border-color: #0d6efd;
+    }
+    .copyright {
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
